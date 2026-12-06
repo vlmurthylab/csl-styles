@@ -22,7 +22,7 @@ const TYPES = [
   ["Journal article", { type: "article-journal", ...journal }],
   ["Journal article, ahead of print (no volume or pages)", { type: "article-journal", "container-title": journal["container-title"], "container-title-short": journal["container-title-short"], DOI: journal.DOI }],
   ["Journal article with a PMCID (in Zotero's Extra field)", { type: "article-journal", ...journal, PMCID: "PMC0000001" }],
-  ["Preprint", { type: "article", publisher: "medRxiv", DOI: "10.0000/made.up" }],
+  ["Preprint", { type: "article", publisher: "medRxiv", DOI: "10.0000/made.up", issued: { "date-parts": [[2021, 5]] } }],  // month only, so the page holds no full date for the PHI check
   ["Book", { type: "book", publisher: "Made-Up Press", "publisher-place": "Ann Arbor (MI)", edition: "2" }],
   ["Edited book", { type: "book", author: undefined, editor: people(2), publisher: "Made-Up Press", "publisher-place": "Ann Arbor (MI)" }],
   ["Book section (chapter)", { type: "chapter", "container-title": "A made-up edited volume", editor: people(1), publisher: "Made-Up Press", "publisher-place": "Ann Arbor (MI)", page: "1-20" }],
